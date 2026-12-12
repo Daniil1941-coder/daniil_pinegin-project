@@ -1,1 +1,1 @@
-# daniil_pinegin-project
+# daniil_pinegin_team_project
